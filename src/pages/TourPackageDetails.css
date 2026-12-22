@@ -1,0 +1,91 @@
+.tour-package-details-page { color: #17352d; background: #faf8f3; }
+.tour-package-detail-hero { height: min(590px, 68vh); min-height: 480px; position: relative; overflow: hidden; color: white; background: #17382e; }
+.tour-package-detail-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 52%; }
+.tour-package-detail-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10,32,26,.76), rgba(10,32,26,.05) 72%), linear-gradient(90deg, rgba(10,32,26,.48), rgba(10,32,26,.08) 72%); }
+.tour-package-back { position: absolute; z-index: 3; top: 112px; left: 7.5%; }
+.tour-package-back a { display: flex; align-items: center; gap: 8px; color: white; font-family: "Manrope", sans-serif; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+.tour-package-back a:hover { color: #e2c788; }
+.tour-package-detail-heading { position: absolute; z-index: 2; left: 7.5%; right: 7.5%; bottom: 56px; }
+.tour-package-detail-heading > .eyebrow { color: #e2c788; letter-spacing: .16em; }
+.tour-package-detail-heading h1 { max-width: 950px; font-family: "Cormorant Garamond", serif; font-size: clamp(58px, 7vw, 94px); font-weight: 500; letter-spacing: -.025em; line-height: .9; margin: 13px 0 20px; text-shadow: 0 4px 20px rgba(0,0,0,.2); }
+.tour-package-detail-meta { display: flex; flex-wrap: wrap; gap: 10px 24px; color: rgba(255,255,255,.92); font-family: "Manrope", sans-serif; font-size: 10px; }
+.tour-package-detail-meta span { display: flex; align-items: flex-start; gap: 7px; }
+.tour-package-detail-meta svg { flex: 0 0 auto; color: #e2c788; }
+.tour-package-detail-layout { display: grid; grid-template-columns: minmax(0, 2.25fr) minmax(260px, .85fr); gap: clamp(32px, 5vw, 72px); max-width: 1420px; margin: 0 auto; padding: 66px 7.5% 90px; align-items: start; }
+.tour-package-main-content { min-width: 0; }
+.tour-package-section-heading .eyebrow, .tour-package-itinerary-heading .eyebrow { color: #8d7449; }
+.tour-package-section-heading h2, .tour-package-itinerary-heading h2, .tour-package-detail-cta h2, .related-tour-heading h2 { color: #17352d; font-family: "Cormorant Garamond", serif; font-size: clamp(38px, 4.2vw, 52px); font-weight: 500; letter-spacing: -.025em; line-height: .98; margin: 10px 0 0; }
+.tour-package-section-heading h2 em, .related-tour-heading h2 em { color: #9b7e4e; }
+.tour-package-standfirst { color: #315746; font-family: "Cormorant Garamond", serif; font-size: 22px; line-height: 1.35; margin: 17px 0 9px; }
+.tour-package-full-description { color: #65706b; font-family: "Manrope", sans-serif; font-size: 12px; line-height: 1.8; margin: 0 0 20px; }
+.tour-package-feature-image { height: 310px; position: relative; overflow: hidden; margin: 22px 0 52px; border-radius: 7px; background: #ddd9ce; }
+.tour-package-feature-image > img { width: 100%; height: 100%; object-fit: cover; }
+.tour-package-feature-image button { position: absolute; right: 13px; bottom: 13px; display: inline-flex; align-items: center; gap: 8px; padding: 11px 14px; border: 0; border-radius: 4px; color: #17352d; background: #faf8f3; font-family: "Manrope", sans-serif; font-size: 10px; cursor: pointer; transition: background .2s ease, transform .2s ease; }
+.tour-package-feature-image button:hover { transform: translateY(-2px); background: #e7dbc0; }
+.tour-package-itinerary { padding: 0; background: transparent; }
+.tour-package-itinerary-heading { margin-bottom: 20px; }
+.tour-package-itinerary-heading h2 { font-size: 40px; }
+.tour-itinerary-list { display: grid; }
+.tour-itinerary-list article { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 17px 0 21px; border-bottom: 0; border-left: 1px solid #d5dccf; }
+.tour-itinerary-list article:first-child { padding-top: 5px; }
+.tour-itinerary-list article > span { color: #b48b4e; font-family: "Cormorant Garamond", serif; font-size: 15px; padding: 0 0 0 17px; }
+.tour-itinerary-list h3, .tour-included-services h3 { color: #17352d; font-family: "Cormorant Garamond", serif; font-size: 22px; font-weight: 600; line-height: 1.15; margin: 0 0 7px; }
+.tour-itinerary-list p { color: #65706b; font-family: "Manrope", sans-serif; font-size: 11px; line-height: 1.75; margin: 0; }
+.tour-included-services { padding: 29px 0 0; margin-top: 7px; border-top: 1px solid #e1dbcf; }
+.tour-included-services ul { display: flex; flex-wrap: wrap; gap: 12px 20px; list-style: none; padding: 0; margin: 15px 0 0; }
+.tour-included-services > p { color: #65706b; font-family: "Manrope", sans-serif; font-size: 11px; line-height: 1.7; margin: 10px 0 0; }
+.tour-included-services li { display: flex; align-items: flex-start; gap: 7px; color: #53625a; font-family: "Manrope", sans-serif; font-size: 10px; line-height: 1.6; }
+.tour-included-services svg { flex: 0 0 16px; color: #55745f; }
+.tour-package-inquiry-card { position: sticky; top: 110px; padding: 30px 28px; border: 1px solid #dce5d8; border-radius: 5px; background: #e6eee4; }
+.tour-package-inquiry-card > .eyebrow { color: #42604c; font-size: 8px; font-weight: 700; letter-spacing: .16em; }
+.tour-package-inquiry-card h2 { color: #17352d; font-family: "Cormorant Garamond", serif; font-size: 31px; font-weight: 500; line-height: 1.02; margin: 15px 0; }
+.tour-package-inquiry-card p { color: #68756f; font-family: "Manrope", sans-serif; font-size: 11px; line-height: 1.8; margin: 0 0 18px; }
+.tour-inquiry-whatsapp { min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; padding: 10px 12px; border: 0; border-radius: 4px; color: white; background: #123d30; font-family: "Manrope", sans-serif; font-size: 10px; font-weight: 700; text-decoration: none; cursor: pointer; transition: background .2s ease, transform .2s ease; }
+.tour-inquiry-whatsapp:hover { transform: translateY(-2px); background: #245440; }
+.tour-package-inquiry-card > small { display: block; margin-top: 14px; color: #65766a; font-family: "Manrope", sans-serif; font-size: 8px; line-height: 1.5; }
+.tour-gallery-modal-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tour-gallery-modal-controls button { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #d9d2c4; border-radius: 50%; color: #17352d; background: transparent; cursor: pointer; }
+.tour-gallery-modal-controls button:hover { border-color: #9b7e4e; background: #f0ece3; }
+.tour-gallery-modal-controls span { color: #65706b; font-family: "Manrope", sans-serif; font-size: 10px; }
+.tour-package-detail-cta { min-height: 240px; display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 52px 7.5%; color: white; background: #17382e; }
+.tour-package-detail-cta h2 { color: white; max-width: 620px; }
+.tour-package-detail-cta h2 em { color: #d1b47e; }
+.tour-package-detail-cta p { color: #ccd5d1; font-family: "Manrope", sans-serif; font-size: 11px; line-height: 1.7; }
+.tour-package-detail-cta .button { flex: 0 0 auto; }
+.related-tour-packages { padding: 78px 7.5%; background: #faf8f3; }
+.related-tour-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 28px; }
+.related-tour-heading h2 { font-size: 45px; }
+.related-tour-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.related-tour-grid a { height: 270px; position: relative; overflow: hidden; color: white; border-radius: 4px; }
+.related-tour-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.related-tour-grid a:hover img { transform: scale(1.04); }
+.related-tour-grid a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10,32,26,.82), transparent 60%); }
+.related-tour-grid a > span { position: absolute; z-index: 2; left: 17px; right: 17px; bottom: 17px; display: grid; gap: 7px; }
+.related-tour-grid small { color: #dec68f; letter-spacing: .13em; font-size: 8px; }
+.related-tour-grid strong { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-family: "Cormorant Garamond", serif; font-size: 23px; }
+
+@media (max-width: 900px) {
+  .tour-package-detail-layout { grid-template-columns: minmax(0, 1.7fr) minmax(230px, .9fr); gap: 28px; padding-right: 6%; padding-left: 6%; }
+  .tour-package-inquiry-card { padding: 24px 20px; }
+  .tour-package-feature-image { height: 280px; }
+  .tour-package-detail-cta { padding-right: 6%; padding-left: 6%; }
+}
+@media (max-width: 680px) {
+  .tour-package-detail-hero { height: 520px; min-height: 480px; }
+  .tour-package-back { top: 98px; left: 6%; }
+  .tour-package-detail-heading { left: 6%; right: 6%; bottom: 38px; }
+  .tour-package-detail-heading h1 { font-size: clamp(48px, 12vw, 64px); }
+  .tour-package-detail-meta { gap: 10px 16px; font-size: 9px; }
+  .tour-package-detail-layout { grid-template-columns: 1fr; gap: 36px; padding: 48px 6% 60px; }
+  .tour-package-section-heading h2 { font-size: 42px; }
+  .tour-package-standfirst { font-size: 20px; }
+  .tour-package-full-description { font-size: 11px; }
+  .tour-package-feature-image { height: 240px; margin: 20px 0 40px; }
+  .tour-package-itinerary-heading h2 { font-size: 36px; }
+  .tour-package-inquiry-card { position: static; padding: 25px 22px; }
+  .tour-package-detail-cta { align-items: flex-start; flex-direction: column; padding: 48px 6%; }
+  .related-tour-packages { padding: 60px 6%; }
+  .related-tour-heading { align-items: flex-start; flex-direction: column; }
+  .related-tour-heading h2 { font-size: 40px; }
+  .related-tour-grid { grid-template-columns: 1fr; }
+}
