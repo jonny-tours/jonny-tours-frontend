@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "ella-adventure-tour",
+    "name": "Ella Adventure Tour",
+    "category": "Adventure Tours",
+    "duration": "2 Days",
+    "durationDays": 2,
+    "places": ["Ella", "Nine Arch Bridge", "Little Adam's Peak"],
+    "description": "Take in Ella's mountain scenery, iconic railway bridge and refreshing hill-country trails.",
+    "fullDescription": "Discover the laid-back charm of Ella on a two-day escape through Sri Lanka's central highlands. Walk to panoramic viewpoints, visit the famous Nine Arch Bridge and enjoy time among the tea-covered hills.",
+    "image": {
+      "src": "/images/ella-nine-arch.png",
+      "alt": "Train crossing the Nine Arch Bridge in Ella"
+    },
+    "gallery": [
+      { "src": "/images/ella-nine-arch.png", "alt": "Nine Arch Bridge in Ella" },
+      { "src": "https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1200&q=85", "alt": "Tea-covered hills in Sri Lanka" }
+    ],
+    "itinerary": [
+      { "day": "Day 1", "title": "Arrive in Ella", "description": "Travel into the hill country, settle in and enjoy an easy introduction to Ella's viewpoints and local cafés." },
+      { "day": "Day 2", "title": "Bridges and mountain trails", "description": "Visit Nine Arch Bridge and take a guided walk to a scenic hilltop before departure." }
+    ],
+    "includedServices": ["Private air-conditioned transport", "Local English-speaking guide", "Flexible sightseeing stops"]
+  },
+  {
+    "slug": "cultural-heritage-tour",
+    "name": "Cultural Heritage Tour",
+    "category": "Cultural Tours",
+    "duration": "3 Days",
+    "durationDays": 3,
+    "places": ["Sigiriya", "Dambulla", "Kandy"],
+    "description": "Explore ancient cities, remarkable historical sites and living Sri Lankan traditions.",
+    "fullDescription": "Follow the stories of Sri Lanka's cultural heartland, from the ancient landscapes around Sigiriya and Dambulla to the sacred heritage of Kandy. The pace and stops can be tailored to your interests.",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1586613831482-fcd50da15bf5?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Ancient rock fortress landscape in Sri Lanka"
+    },
+    "gallery": [
+      { "src": "https://images.unsplash.com/photo-1586613831482-fcd50da15bf5?auto=format&fit=crop&w=1200&q=85", "alt": "Sigiriya landscape" },
+      { "src": "/images/kandy-temple.png", "alt": "Cultural heritage in Kandy" }
+    ],
+    "itinerary": [
+      { "day": "Day 1", "title": "Sigiriya and the ancient plains", "description": "Arrive in the Cultural Triangle and explore the surrounding heritage landscape." },
+      { "day": "Day 2", "title": "Dambulla to Kandy", "description": "Visit Dambulla and continue through the central highlands to Kandy." },
+      { "day": "Day 3", "title": "Discover Kandy", "description": "Spend time exploring Kandy's cultural landmarks before your onward journey." }
+    ],
+    "includedServices": ["Private air-conditioned transport", "Local English-speaking guide", "Flexible sightseeing stops"]
+  },
+  {
+    "slug": "wildlife-safari-tour",
+    "name": "Wildlife Safari Tour",
+    "category": "Wildlife Tours",
+    "duration": "2 Days",
+    "durationDays": 2,
+    "places": ["Yala", "Tissamaharama"],
+    "description": "Experience Sri Lanka's wildlife and natural beauty on a thoughtfully planned safari escape.",
+    "fullDescription": "Spend two days exploring the landscapes around Yala with time for a guided safari and a relaxed overnight stay nearby. Wildlife sightings vary by season and are never guaranteed; responsible viewing is always encouraged.",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Wild elephant in a natural landscape"
+    },
+    "gallery": [
+      { "src": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85", "alt": "Wildlife in Sri Lanka" },
+      { "src": "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1200&q=85", "alt": "Safari landscape" }
+    ],
+    "itinerary": [
+      { "day": "Day 1", "title": "Journey to the wild", "description": "Travel to the Yala region and enjoy a relaxed afternoon near the park." },
+      { "day": "Day 2", "title": "Guided safari experience", "description": "Set out with a local safari guide, then continue to your next destination." }
+    ],
+    "includedServices": ["Private transport to the Yala region", "Local tour coordination", "Safari timing assistance"]
+  },
+  {
+    "slug": "southern-beach-escape",
+    "name": "Southern Beach Escape",
+    "category": "Multi-Day Tours",
+    "duration": "3 Days",
+    "durationDays": 3,
+    "places": ["Galle", "Unawatuna", "Mirissa"],
+    "description": "Enjoy southern coastlines, historic Galle and unhurried days beside the ocean.",
+    "fullDescription": "Take the scenic route along Sri Lanka's southern coast. Discover Galle's historic streets, find a favourite stretch of sand and leave plenty of time to enjoy the sea at your own pace.",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Tropical beach on Sri Lanka's southern coast"
+    },
+    "gallery": [
+      { "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85", "alt": "Tropical beach" },
+      { "src": "https://images.unsplash.com/photo-1569670380685-4582bf29a24a?auto=format&fit=crop&w=1200&q=85", "alt": "Unawatuna beach in Sri Lanka" }
+    ],
+    "itinerary": [
+      { "day": "Day 1", "title": "Galle Fort and the coast", "description": "Explore the historic streets of Galle Fort and continue to your coastal stay." },
+      { "day": "Day 2", "title": "A day by the sea", "description": "Enjoy a flexible day for swimming, relaxing or discovering nearby coastal towns." },
+      { "day": "Day 3", "title": "Coastal morning", "description": "Take a final beachside morning before your onward journey." }
+    ],
+    "includedServices": ["Private air-conditioned transport", "Local travel support", "Flexible coastal stops"]
+  },
+  {
+    "slug": "kandy-day-tour",
+    "name": "Kandy Day Tour",
+    "category": "One-Day Tours",
+    "duration": "1 Day",
+    "durationDays": 1,
+    "places": ["Kandy", "Temple of the Tooth", "Kandy Lake"],
+    "description": "Discover Kandy's sacred landmarks, lakeside views and vibrant cultural heritage in a day.",
+    "fullDescription": "Spend a day discovering Kandy with a local guide. Visit the city's best-known cultural landmarks, take a peaceful walk by the lake and enjoy a flexible itinerary shaped around your interests.",
+    "image": {
+      "src": "/images/kandy-temple.png",
+      "alt": "Temple and cultural dancers in Kandy"
+    },
+    "gallery": [
+      { "src": "/images/kandy-temple.png", "alt": "Kandy cultural landmark" },
+      { "src": "https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1200&q=85", "alt": "Sri Lankan hill country" }
+    ],
+    "itinerary": [
+      { "day": "Morning", "title": "Kandy's cultural heart", "description": "Visit important cultural landmarks with time for a guided introduction to the city." },
+      { "day": "Afternoon", "title": "Lakeside and local discoveries", "description": "Enjoy Kandy Lake and choose a final stop before the return journey." }
+    ],
+    "includedServices": ["Private air-conditioned transport", "Local English-speaking guide", "Flexible sightseeing stops"]
+  }
+]

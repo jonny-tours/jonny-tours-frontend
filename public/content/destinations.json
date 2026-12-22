@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "sigiriya",
+    "name": "Sigiriya",
+    "category": "Cultural",
+    "shortDescription": "Explore the ancient rock fortress of Sri Lanka.",
+    "description": "Sigiriya rises dramatically from the central plains of Sri Lanka, crowned by the ruins of an ancient royal citadel. Its remarkable frescoes, landscaped gardens and enormous lion staircase reveal a remarkable chapter in island history.",
+    "location": "Sigiriya, Central Province",
+    "mapUrl": "https://maps.google.com/?q=Sigiriya+Sri+Lanka",
+    "entranceFee": "Discuss with your guide",
+    "bestTime": "January to April",
+    "travelTips": "Start early to avoid the heat, wear comfortable footwear and carry water.",
+    "nearbyAttractions": ["Pidurangala Rock", "Dambulla Cave Temple", "Minneriya National Park"],
+    "coverImage": {"src":"/images/sigiriya-pidurangala.png","alt":"Sigiriya Rock at sunrise"},
+    "gallery": [
+      {"src":"https://images.unsplash.com/photo-1586613831482-fcd50da15bf5?auto=format&fit=crop&w=1200&q=85","alt":"Sigiriya landscape"},
+      {"src":"https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1200&q=85","alt":"Central Sri Lanka"}
+    ]
+  },
+  {
+    "slug": "ella",
+    "name": "Ella",
+    "category": "Hill Country",
+    "shortDescription": "Discover beautiful mountain views and scenic trails.",
+    "description": "Ella is a small highland town surrounded by tea estates, misty peaks and winding trails. Ride the famous railway, cross the Nine Arch Bridge or spend an unhurried afternoon watching the clouds roll through the valley.",
+    "location": "Ella, Uva Province",
+    "mapUrl": "https://maps.google.com/?q=Ella+Sri+Lanka",
+    "entranceFee": "Free to explore the town",
+    "bestTime": "January to March",
+    "travelTips": "Bring a light jacket, reserve popular train seats early and allow time for walking trails.",
+    "nearbyAttractions": ["Nine Arch Bridge", "Little Adam's Peak", "Ella Rock"],
+    "coverImage": {"src":"/images/ella-nine-arch.png","alt":"Train crossing the Nine Arch Bridge in Ella"},
+    "gallery": [
+      {"src":"https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1200&q=85","alt":"Ella tea country"},
+      {"src":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85","alt":"Sri Lanka valley"}
+    ]
+  },
+  {
+    "slug": "mirissa",
+    "name": "Mirissa",
+    "category": "Beach",
+    "shortDescription": "Enjoy tropical beaches and coastal experiences.",
+    "description": "Mirissa blends a laid-back palm-lined beach with memorable ocean experiences. It is known for golden sunsets, swimming coves and responsible whale and dolphin watching tours.",
+    "location": "Mirissa, Southern Province",
+    "mapUrl": "https://maps.google.com/?q=Mirissa+Sri+Lanka",
+    "entranceFee": "Free to visit the beach",
+    "bestTime": "November to April",
+    "travelTips": "Choose licensed wildlife operators, protect skin from tropical sun and swim only in safe conditions.",
+    "nearbyAttractions": ["Secret Beach", "Coconut Tree Hill", "Weligama"],
+    "coverImage": {"src":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=88","alt":"Mirissa tropical beach"},
+    "gallery": [
+      {"src":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85","alt":"Mirissa coast"},
+      {"src":"https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=1200&q=85","alt":"Southern Sri Lanka coast"}
+    ]
+  },
+  {
+    "slug": "yala",
+    "name": "Yala",
+    "category": "Wildlife",
+    "shortDescription": "Experience Sri Lanka's amazing wildlife.",
+    "description": "Yala National Park is one of Sri Lanka's finest wildlife destinations. Dry forests, lagoons and grasslands support elephants, crocodiles, deer and a rich variety of birds, as well as the island's elusive leopard.",
+    "location": "Yala, Southern Province",
+    "mapUrl": "https://maps.google.com/?q=Yala+National+Park+Sri+Lanka",
+    "entranceFee": "Varies by park entry and safari",
+    "bestTime": "February to July",
+    "travelTips": "Choose a responsible safari operator, stay inside the vehicle and follow park guide instructions.",
+    "nearbyAttractions": ["Bundala National Park", "Sithulpawwa Temple", "Kirinda"],
+    "coverImage": {"src":"https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1800&q=88","alt":"Sri Lankan wildlife safari"},
+    "gallery": [
+      {"src":"https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85","alt":"Wildlife in Sri Lanka"},
+      {"src":"https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=1200&q=85","alt":"Nature safari"}
+    ]
+  },
+  {
+    "slug": "kandy",
+    "name": "Kandy",
+    "category": "Cultural",
+    "shortDescription": "Discover a sacred city of hills, temples and culture.",
+    "description": "Kandy is a leafy cultural capital set around a beautiful lake and surrounded by green hills. It is home to revered temples, lively streets and traditions that reflect the island's rich history.",
+    "location": "Kandy, Central Province",
+    "mapUrl": "https://maps.google.com/?q=Kandy+Sri+Lanka",
+    "entranceFee": "Varies by attraction",
+    "bestTime": "January to April",
+    "travelTips": "Dress respectfully for temples and allow time for the scenic train or road journey.",
+    "nearbyAttractions": ["Temple of the Tooth", "Kandy Lake", "Royal Botanical Gardens"],
+    "coverImage": {"src":"/images/kandy-temple.png","alt":"Temple and cultural dancers in Kandy"},
+    "gallery": [
+      {"src":"https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1200&q=85","alt":"Central highlands"},
+      {"src":"https://images.unsplash.com/photo-1566837497312-7be5c2e8d6ce?auto=format&fit=crop&w=1200&q=85","alt":"Sri Lankan hill landscape"}
+    ]
+  },
+  {
+    "slug": "nuwara-eliya",
+    "name": "Nuwara Eliya",
+    "category": "Hill Country",
+    "shortDescription": "Explore misty tea gardens and cool mountain scenery.",
+    "description": "Nuwara Eliya is known for tea estates, cool weather and mountain landscapes. Its quiet roads, gardens and colonial-era atmosphere offer a refreshing change of pace.",
+    "location": "Nuwara Eliya, Central Province",
+    "mapUrl": "https://maps.google.com/?q=Nuwara+Eliya+Sri+Lanka",
+    "entranceFee": "Free to explore the town",
+    "bestTime": "February to May",
+    "travelTips": "Bring a warm layer and expect mountain mist, rain or cool evenings.",
+    "nearbyAttractions": ["Gregory Lake", "Pedro Tea Estate", "Horton Plains"],
+    "coverImage": {"src":"/images/nuwara-eliya.png","alt":"Tea plantations in Nuwara Eliya"},
+    "gallery": [
+      {"src":"https://images.unsplash.com/photo-1566837497312-7be5c2e8d6ce?auto=format&fit=crop&w=1200&q=85","alt":"Nuwara Eliya tea country"},
+      {"src":"https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1200&q=85","alt":"Central mountain landscape"}
+    ]
+  }
+]

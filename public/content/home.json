@@ -1,0 +1,206 @@
+{
+  "settings": {
+    "businessName": "Jonny Tours",
+    "logoText": "JONNY TOURS",
+    "tagline": "THE HEART OF SRI LANKA",
+    "phone": "",
+    "whatsapp": "",
+    "email": ""
+  },
+  "hero": {
+    "eyebrow": "A SMALL ISLAND. A WORLD OF WONDER.",
+    "heading": "Not just a journey.",
+    "emphasis": "Sri Lankan",
+    "headingSuffix": "love story.",
+    "subtitle": "Ancient wonders. Wild encounters. Hidden shores. Discover the island we call home, in a way that's truly yours.",
+    "primaryLabel": "Explore Our Tours",
+    "secondaryLabel": "Discover Sri Lanka",
+    "location": "SIGIRIYA, SRI LANKA",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1586613831482-fcd50da15bf5?auto=format&fit=crop&w=2200&q=88",
+      "alt": "Golden morning light over Sri Lanka's lush green landscape"
+    }
+  },
+  "intro": {
+    "eyebrow": "AYUBOWAN. WELCOME TO SRI LANKA.",
+    "heading": "See our home",
+    "emphasis": "through local eyes.",
+    "videoUrl": "",
+    "videoPoster": "/images/ella-nine-arch.png",
+    "videoPosterAlt": "A train crossing the Nine Arch Bridge in Ella",
+    "paragraphs": [
+      "There's a Sri Lanka beyond the postcards. It's in the warmth of a village welcome, the taste of a home-cooked meal, and the quiet magic of a road less travelled.",
+      "At Jonny Tours, we bring you closer to it all. With local knowledge and a personal touch, we help turn your travel dreams into an island story of your own."
+    ]
+  },
+  "destinations": [
+    {
+      "name": "Sigiriya",
+      "category": "ANCIENT WONDERS",
+      "description": "Climb a legendary rock fortress rising above ancient gardens and sweeping central plains.",
+      "image": {
+        "src": "/images/sigiriya-pidurangala.png",
+        "alt": "Sigiriya Rock at sunrise"
+      }
+    },
+    {
+      "name": "Ella",
+      "category": "HILL COUNTRY",
+      "description": "Wander cool tea country, misty trails and the famous Nine Arch Bridge.",
+      "image": {
+        "src": "/images/ella-nine-arch.png",
+        "alt": "Train crossing the Nine Arch Bridge in Ella"
+      }
+    },
+    {
+      "name": "Mirissa",
+      "category": "COASTAL ESCAPE",
+      "description": "Slow down on golden beaches, sail for whale sightings and watch unforgettable sunsets.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85",
+        "alt": "Palm-fringed beach on the Sri Lankan coast"
+      }
+    },
+    {
+      "name": "Yala",
+      "category": "WILD SRI LANKA",
+      "description": "Explore jungles, lagoons and wildlife-rich landscapes on an intimate safari.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85",
+        "alt": "Wild elephant in a natural landscape"
+      }
+    },
+    {
+      "name": "Kandy",
+      "category": "CULTURAL CAPITAL",
+      "description": "Discover a sacred city surrounded by hills, lakes and living traditions.",
+      "image": {
+        "src": "/images/kandy-temple.png",
+        "alt": "Kandy temple and cultural dancers"
+      }
+    },
+    {
+      "name": "Nuwara Eliya",
+      "category": "COOL HILL COUNTRY",
+      "description": "Explore misty tea gardens, colonial charm and cool mountain scenery.",
+      "image": {
+        "src": "/images/nuwara-eliya.png",
+        "alt": "Tea plantations in Nuwara Eliya"
+      }
+    }
+  ],
+  "packages": [
+    {
+      "name": "The Sri Lanka Soul Journey",
+      "category": "THE SIGNATURE JOURNEY",
+      "duration": "10 days",
+      "places": ["Sigiriya", "Ella", "Yala", "Mirissa"],
+      "description": "Culture, wildlife and coastlines woven into one beautifully personal island escape.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=1000&q=85",
+        "alt": "Tea plantations in Sri Lanka"
+      }
+    },
+    {
+      "name": "Wild & Wonderful",
+      "category": "ADVENTURE",
+      "duration": "7 days",
+      "places": ["Udawalawe", "Yala", "Sinharaja"],
+      "description": "An immersive journey through Sri Lanka's forests, national parks and protected wild places.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85",
+        "alt": "Sri Lankan wildlife"
+      }
+    },
+    {
+      "name": "Heritage & Hills",
+      "category": "CULTURAL",
+      "duration": "6 days",
+      "places": ["Kandy", "Sigiriya", "Ella"],
+      "description": "Ancient stories, sacred sites and cool mountain roads at an easy, considered pace.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1586613831482-fcd50da15bf5?auto=format&fit=crop&w=1000&q=85",
+        "alt": "Ancient Sri Lankan landscape"
+      }
+    }
+  ],
+  "experiences": {
+    "eyebrow": "COLLECT MOMENTS, NOT MILES",
+    "heading": "The best stories",
+    "emphasis": "are lived.",
+    "subtitle": "A sunrise worth waking up for. A new friend along the way. An island that feels a little like home.",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1610045058619-8c37e8913c55?auto=format&fit=crop&w=1800&h=700&q=88",
+      "alt": "Palm trees silhouetted against the setting sun over the ocean"
+    }
+  },
+  "whyUs": [
+    { "title": "We know the way", "text": "Local insight that takes you beyond the guidebook and closer to the real Sri Lanka." },
+    { "title": "It's all about you", "text": "Your interests. Your pace. A thoughtfully shaped journey, not a one-size-fits-all tour." },
+    { "title": "Wonder, without the worry", "text": "A friendly travel companion to help with the details, so you can enjoy the moment." },
+    { "title": "Travel with a little heart", "text": "Meaningful connections with the places, people and nature that make our island special." }
+  ],
+  "reviews": [],
+  "updates": [
+    {
+      "title": "A better time to explore the hill country",
+      "category": "TRAVEL GUIDE",
+      "text": "The central hills are at their most inviting outside the busiest periods. Pack light layers, plan scenic rail travel, and leave room for slow mornings.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=900&q=85",
+        "alt": "Tea-covered hills in Sri Lanka"
+      }
+    },
+    {
+      "title": "Wildlife travel, thoughtfully",
+      "category": "RESPONSIBLE TRAVEL",
+      "text": "Keep a respectful distance, choose responsible guides and let the rhythms of the landscape set the pace.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85",
+        "alt": "Wildlife in its natural habitat"
+      }
+    },
+    {
+      "title": "Island flavours worth discovering",
+      "category": "LOCAL CULTURE",
+      "text": "From roadside short eats to fragrant rice and curry, every region has a taste story waiting to be shared.",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85",
+        "alt": "Traditional Sri Lankan food"
+      }
+    },
+    {
+      "title": "A scenic pause in Ella",
+      "category": "HILL COUNTRY",
+      "text": "Take the slower route through tea country, pause for the mountain views and leave time to enjoy Ella at your own pace.",
+      "image": {
+        "src": "/images/ella-nine-arch.png",
+        "alt": "Train crossing the Nine Arch Bridge in Ella"
+      }
+    },
+    {
+      "title": "Discover the heart of Kandy",
+      "category": "CULTURAL HERITAGE",
+      "text": "Explore Kandy's lakeside setting and cultural landmarks with time to appreciate the city's living traditions.",
+      "image": {
+        "src": "/images/kandy-temple.png",
+        "alt": "Temple and cultural dancers in Kandy"
+      }
+    },
+    {
+      "title": "Slow days in tea country",
+      "category": "SLOW TRAVEL",
+      "text": "Cool mornings, green hills and scenic journeys make Sri Lanka's highlands a lovely place to slow down.",
+      "image": {
+        "src": "/images/nuwara-eliya.png",
+        "alt": "Tea plantations in Nuwara Eliya"
+      }
+    }
+  ],
+  "contact": {
+    "eyebrow": "YOUR SRI LANKAN STORY STARTS HERE",
+    "heading": "Let's make it",
+    "emphasis": "unforgettable.",
+    "subtitle": "Tell us what your dream journey looks like. We'll take it from there."
+  }
+}
