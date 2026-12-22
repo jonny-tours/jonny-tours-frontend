@@ -1,0 +1,23 @@
+.footer { background: #faf8f3; color: #17352d; padding: 60px 8% 22px; }
+.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 40px; }
+.footer .brand { color: #17352d; }
+.footer-top p { color: #68756f; font-family: "Manrope", sans-serif; font-size: 11px; line-height: 1.8; }
+.footer-links { display: flex; flex-direction: column; gap: 9px; font-size: 11px; }
+.footer-links h4, .footer-invitation h4 { font-family: "Cormorant Garamond", serif; font-size: 16px; color: #17352d; margin: 0 0 9px; }
+.footer-links a, .footer-links button { color: #596961; }
+.footer-links button { border: 0; background: none; color: #596961; padding: 0; text-align: left; cursor: pointer; }
+.footer-invitation p { color: #68756f; font-family: "Manrope", sans-serif; font-size: 10px; line-height: 1.7; }
+.footer-invitation button { border: 0; background: none; color: #17352d; display: flex; gap: 7px; align-items: center; padding: 7px 0; border-bottom: 1px solid #d1b47e; cursor: pointer; }
+.footer-bottom { border-top: 1px solid #ddd5c5; margin-top: 45px; padding-top: 18px; display: flex; justify-content: space-between; color: #87928d; font-size: 9px; }
+.footer-bottom span:nth-child(2) { display: flex; align-items: center; gap: 6px; }
+
+@media (max-width: 900px) {
+  .footer-top { grid-template-columns: 2fr 1fr 1fr; }
+  .footer-invitation { display: none; }
+}
+@media (max-width: 620px) {
+  .footer { padding: 45px 6% 20px; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-top > div:first-child { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; gap: 10px; }
+}
